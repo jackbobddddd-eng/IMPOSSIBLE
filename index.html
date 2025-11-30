@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Connect 4 — Neon Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Connect 4</h1>
+
+    <div id="controls">
+      <button id="aiBtn">Toggle AI</button>
+    </div>
+
+    <div id="onlineControls">
+      <button id="hostBtn" disabled>Host Game</button>
+      <input id="joinInput" placeholder="Enter Host ID">
+      <button id="joinBtn">Join Game</button>
+      <p id="hostStatus">Your ID: <span id="myId">Generating...</span></p>
+    </div>
+
+    <h2 id="status">Waiting...</h2>
+
+    <div id="board"></div>
+
+    <footer>Teddy Jephson Incorporated</footer>
+  </div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
